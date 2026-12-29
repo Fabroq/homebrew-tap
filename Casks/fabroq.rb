@@ -1,6 +1,6 @@
 cask "fabroq" do
-  version "0.13.27"
-  sha256 "6ae53e03a37c77af013c0cc1d6df8036c8f52f5d06636ff00d9ffb3a472e8fd4"
+  version "0.13.28"
+  sha256 "b94a47ea924e0ae73e00aa0ee928f046dc8ef9b93392de02acd11fa2fa77c277"
 
   url "https://github.com/loaitayem/fabroq-downloads/releases/download/cli-v#{version}/fabroq-cli-#{version}-macos-arm64.tar.gz"
   name "Fabroq CLI"
