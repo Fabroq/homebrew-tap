@@ -1,10 +1,10 @@
 cask "fabroq" do
   os macos: "macos", linux: "linux"
 
-  version "0.13.30"
-  sha256 arm:          "2377edd9472ee686c8c1f7a84b0d578ccc98d273bae73b1ea1da0616b89c16d1",
-         arm64_linux:  "aa37d4ff1dfc7c78ed75d30290dff607b766ec1cc233d8a7027dbbcf8c316b1a",
-         x86_64_linux: "68bc00b5950521a73243ee421771262bde5898ec29e8390c7bcf0dbff27a8572"
+  version "0.13.31"
+  sha256 arm:          "4b83e787f0bd2c3c4f5127db6216dc35af4279cfce0efe6bc6d10e19463de80f",
+         arm64_linux:  "962ac0503dd797ce5dc2937cfc654783d1e5283746b3512f6be5a1bad233b8fd",
+         x86_64_linux: "49118d6e37f105d1bb327ee1565317c933ca670b30243310359cdecbeb4d8e97"
 
   on_macos do
     arch arm: "arm64"
