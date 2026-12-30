@@ -10,6 +10,6 @@ Fabroq helps you write and change code in your terminal. It doesn't include an A
 
 On Linux, Fabroq uses `bubblewrap` to isolate the commands you approve. If that doesn't work on your system, Fabroq tells you and asks before each command. [What Linux needs](https://github.com/loaitayem/fabroq-downloads/blob/main/install/CLI.md#what-you-need)
 
-To update, run `fabroq update`. To remove it, run `brew uninstall --cask fabroq`. Your conversations and settings stay. To move their usual folder, `~/.config/fabroq-cli`, to the Trash too, run `brew uninstall --zap --cask fabroq` instead. If you set `FABROQ_HOME` to keep them somewhere else, don't choose a folder inside `~/.local/share/fabroq-cli`: removing Fabroq deletes everything in there.
+To update, run `fabroq update`. To remove it, run `brew uninstall --cask fabroq`. Your conversations and settings stay. To move their usual folder, `~/.config/fabroq-cli`, to the Trash too, run `brew uninstall --zap --cask fabroq` instead. If you set `FABROQ_HOME` to keep them somewhere else, don't use `~/.local/share/fabroq-cli`, `~/.local/share/fabroq-cli.previous`, `~/.local/share/fabroq-python` or a folder inside one of them. Uninstalling Fabroq deletes these three folders.
 
 Need help? Email contact@fabroq.com.
